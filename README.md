@@ -1,0 +1,1 @@
+Initializing readme for a static repeated game for dress to impress
